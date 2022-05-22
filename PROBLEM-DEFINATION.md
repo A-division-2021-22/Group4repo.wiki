@@ -1,6 +1,6 @@
 
-# 1.2 Basic Survey and requirements
-## Table 2 : Observation from literature survey
+# 1.1 Basic Survey and requirements
+## Table 1 : Observation from literature survey
 |SL.No|Observation from surveys |Requirements|
 |-----|-------------------------|------------|
 |01.|Do you want the feeder to be completely automatic?|It could be semiautomatic|
