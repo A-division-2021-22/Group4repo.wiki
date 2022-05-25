@@ -13,3 +13,8 @@ Sl.no| Questions | Answers | Objective/Functions/Constraints |
 08|What could be the size of the feeder?|1.5ft*1.5ft|constraint|
 09|do you want to feed one cat at a time or more?|One cat at at time|constraint|
 10|any colour or theme suggestion for the device to attract your pet?|no|objective|
+11|Amount of food given for one animal at one time should be adjustable?|its should be adjustable(upto 250 grm)|constant|
+12|any specific function you except the device to do?|when there is need to refill the food|function| 
+13|do you want the feeder to remove the leftover food|not required|function|
+14|is your pet scared of noises or sensors beeps,is it fine for us to add them in there?|no it finds them amusing,you can add them|function|
+15|what capacity food do you want to store(in days or in grams)in the device to contain|minimum of two days|constraint|
