@@ -24,12 +24,16 @@ Sl.no| Questions | Answers | Objective/Functions/Constraints |
 19|Is your pet scared of noises or sensor beeps,is it fine for us to|No it finds them amusing ,you can add them|function|
 20|what capacity of food do you want to store (in days or grams)|minimum of two days|constraint|
 
+  #    1.3 Identifying Clients Objectives  #
 
+step 1:prepare a list of design objectives
 
-
-
-
-
-
-
-
+Table 3: Objectives identified
+|SI NO|  Ojectives   |
+|-----|--------------|
+|01|Machine should be autometic |
+|02|Autometic feeder  machine should be for cat|
+|03| Machine should be portable|
+|04|Machine should sustain only solid food items|
+|05|Machines compartments should withstand the enough food|
+|06|Machine should not be covered with attracted sheets rather then acrylic sheets|
