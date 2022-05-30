@@ -17,12 +17,10 @@ Sl.no| Questions | Answers | Objective/Functions/Constraints |
 12|any specific function you except the device to do?|when there is need to refill the food|function| 
 13|do you want the feeder to remove the leftover food|not required|function|
 14|is your pet scared of noises or sensors beeps,is it fine for us to add them in there?|no it finds them amusing,you can add them|function|
-15|what capacity food do you want to store(in days or in grams)in the device to contain|minimum of two days|constraint|
-16|any specific function you expect the device to do ?|when there is need to refill the food|function|
-17|do you want the feeder to remove the leftover food|not required|
-18|
-19|Is your pet scared of noises or sensor beeps,is it fine for us to|No it finds them amusing ,you can add them|function|
-20|what capacity of food do you want to store (in days or grams)|minimum of two days|constraint|
+15|Do you want a storage?|Yes|Function|
+16|What capacity of food do you want to store(in days or in grams)in the device|Minimum for two days|constraint|
+17|What kind of shape do you prefer?|Cylindrical|Objective|
+18|Which material should preferably used for the feeder?|(Acrylic)|Objective|
 
 ## 1.2 Basic Survey Requirement
   
