@@ -38,5 +38,5 @@ Table 3: Objectives identified
 |05|Machines compartments should withstand the enough food|
 |06|Machine should not be covered with attracted sheets rather then acrylic sheets should be used|
 
-### #  problem defination version 1.1:-  #
+###  Problem definition version 1.1:- 
 Design a autometic animal feeder for cat. which should be portable and should withstand only solid food items .  The compartments should withstand the enough food . it should be covered with acrylic sheets rather than the attractive once.  
