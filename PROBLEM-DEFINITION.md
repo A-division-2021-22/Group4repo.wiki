@@ -24,6 +24,14 @@ Sl.no| Questions | Answers | Objective/Functions/Constraints |
 19|Is your pet scared of noises or sensor beeps,is it fine for us to|No it finds them amusing ,you can add them|function|
 20|what capacity of food do you want to store (in days or grams)|minimum of two days|constraint|
 
+## 1.2 Basic Survey Requirement
+  
+Sl.no| Observation from surveys | Requriments|
+|----|---------------------------|------------|
+1.| Weight of Machine| It should be easy to carry and transport|
+2.| Cost| The machine should be built with my budget|
+3.| Material to be used| The Material should not be easily damaged by cat|
+
   #    1.3 Identifying Clients Objectives  #
 
 step 1:prepare a list of design objectives
