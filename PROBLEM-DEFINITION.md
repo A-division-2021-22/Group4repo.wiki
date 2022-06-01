@@ -54,9 +54,9 @@ step 1:prepare a list of design constraints
 Table 3: Identified constraints
 |SI NO|  Constraints   |
 |-----|--------------|
-|01|feeding one cat a time|
-|02|food is bread chunk size|
-|03|budget of feeder is 3000|
-|04|size of feeder should be 1.5ft*1.5ft|
-|05|food given at one time is upto 250 gms|
-|06| capacity of storage is upto two days|        
+|01|Feeding one cat a time|
+|02|Food is bread chunk size|
+|03|Sudget of feeder is 3000|
+|04|Size of feeder should be 1.5ft*1.5ft|
+|05|Food given at one time is upto 250 gms|
+|06|Capacity of storage is upto two days|        
