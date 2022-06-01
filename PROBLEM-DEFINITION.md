@@ -69,6 +69,7 @@ Design a automatic animal feeder for cats which should be portable and which wit
 Step 1: Prepare a list of design functions
 Table 5: Identified Functions
 |Sl.no|Functions|
+|-----|---------|
 |01|sensing the cat|
 |02|storing sufficient amount of food|
 |03|Removing leftover food| 
