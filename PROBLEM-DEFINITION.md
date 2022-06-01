@@ -3,8 +3,8 @@
 ### 1.1 Question and Answer
 Sl.no| Questions | Answers | Objective/Functions/Constraints |
 |----|-----------|---------|---------------------------------|
- |01  |What kind of machine do you want?| An Automatic feeder for my pet| Objective|
-02    | For which pet do you require the automatic feeder?| Cats | Objective|
+|01  |What kind of machine do you want?| An Automatic feeder for my pet| Objective|
+02 | For which pet do you require the automatic feeder?| Cats | Objective|
 03 |Do you want the feeder to sense the pet cat?| Yes| Function|
 04| What kind of food you feed your cat?| Bread chunk size| constraint|
 05| what could be the budget of the feeder?| Upto 3000 | constraint|
@@ -22,7 +22,9 @@ Sl.no| Questions | Answers | Objective/Functions/Constraints |
 17|What kind of shape do you prefer?|Cylindrical|Objective|
 18|Which material should preferably used for the feeder?|(Acrylic)|Objective|
 
-## 1.2 Basic Survey Requirement
+## 1.2 Basic Survey Requirementstep 1:prepare a list of design objectives
+
+Table 3: Objectives identified
   
 Sl.no| Observation from surveys | Requriments|
 |----|---------------------------|------------|
@@ -46,4 +48,10 @@ Table 3: Objectives identified
 
 ###  Problem definition version 1.1:- 
 Design a automatic animal feeder for cat. which should be portable and should withstand only solid food items .  The compartments should withstand the enough food . it should be covered with acrylic sheets rather than the attractive once. 
-##  
+#    1.4 Identifying Constraints  #
+step 1:prepare a list of design constraints
+
+Table 3: Identified constraints
+|SI NO|  Constraints   |
+|-----|--------------|
+|01|
