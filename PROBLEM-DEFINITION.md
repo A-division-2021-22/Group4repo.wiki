@@ -3,11 +3,11 @@
 ### 1.1 Question and Answer
 Sl.no| Questions | Answers | Objective/Functions/Constraints |
 |----|-----------|---------|---------------------------------|
- |01  |what kind of machine do you want| An Automatic feeder for my pet| Objective|
-02    | For which pet do you require the Automatic feeder| Cats | Objective|
-03 |Do you want the feeder to sense the pet cat| Yes| Function|
-04| Want kind of food you feed your cat| Bread chunk size| constraint|
-05| what could be the budget of the Feeder| Upto 3000 | constraint|
+ |01  |What kind of machine do you want?| An Automatic feeder for my pet| Objective|
+02    | For which pet do you require the automatic feeder?| Cats | Objective|
+03 |Do you want the feeder to sense the pet cat?| Yes| Function|
+04| What kind of food you feed your cat?| Bread chunk size| constraint|
+05| what could be the budget of the feeder?| Upto 3000 | constraint|
 06|Do you want the feeder to be fixed or portable?|portable|objective|
 07|Do you want it to feed food and water both?|no only solid food?|objective|
 08|What could be the size of the feeder?|1.5ft*1.5ft|constraint|
@@ -37,7 +37,7 @@ step 1:prepare a list of design objectives
 Table 3: Objectives identified
 |SI NO|  Ojectives   |
 |-----|--------------|
-|01|Machine should be autometic |
+|01|Machine should be automatic |
 |02|Autometic feeder  machine should be for cat|
 |03| Machine should be portable|
 |04|Machine should sustain only solid food items|
@@ -45,5 +45,5 @@ Table 3: Objectives identified
 |06|Machine should not be covered with attracted sheets rather then acrylic sheets should be used|
 
 ###  Problem definition version 1.1:- 
-Design a autometic animal feeder for cat. which should be portable and should withstand only solid food items .  The compartments should withstand the enough food . it should be covered with acrylic sheets rather than the attractive once. 
+Design a automatic animal feeder for cat. which should be portable and should withstand only solid food items .  The compartments should withstand the enough food . it should be covered with acrylic sheets rather than the attractive once. 
 ##  
