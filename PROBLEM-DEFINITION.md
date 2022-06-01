@@ -65,4 +65,12 @@ Table 3: Identified constraints
 ###  Problem definition version 1.2:- 
 Design a automatic animal feeder for cats which should be portable and which withstands solid food items .  The compartments should withstand the enough food . made out of acrylic sheets. The feeder should feed one cat a time , budget of the feeder is 3000 and size is 1.5ft*1.5ft and one serving is upto 250 gms.the feeder can accomadate food of two days. 
 
+# 1.5 Establish Functions
+Step 1: Prepare a list of design functions
+Table 5: Identified Functions
+|Sl.no|Functions|
+|01|sensing the cat|
+|02|storing sufficient amount of food|
+|03|Removing leftover food| 
+|04|Signals|
       
