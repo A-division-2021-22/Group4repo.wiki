@@ -47,7 +47,8 @@ Table 3: Objectives identified
 |06|Machine should not be covered with attracted sheets rather then acrylic sheets should be used|
 
 ###  Problem definition version 1.1:- 
-Design a automatic animal feeder for cat. which should be portable and should withstand only solid food items .  The compartments should withstand the enough food . it should be covered with acrylic sheets rather than the attractive once. 
+Design a automatic animal feeder for cats which should be portable and which withstands solid food items .  The compartments should withstand the enough food . made out of acrylic sheets
+
 #    1.4 Identifying Constraints  #
 step 1:prepare a list of design constraints
 
@@ -55,8 +56,13 @@ Table 3: Identified constraints
 |SI NO|  Constraints   |
 |-----|--------------|
 |01|Feeding one cat a time|
-|02|Food is bread chunk size|
-|03|Sudget of feeder is 3000|
+|02|Food should be bread chunk size|
+|03|budget of feeder is 3000|
 |04|Size of feeder should be 1.5ft*1.5ft|
 |05|Food given at one time is upto 250 gms|
-|06|Capacity of storage is upto two days|        
+|06|Capacity of storage is upto two days|  
+
+###  Problem definition version 1.2:- 
+Design a automatic animal feeder for cats which should be portable and which withstands solid food items .  The compartments should withstand the enough food . made out of acrylic sheets. The feeder should feed one cat a time , budget of the feeder is 3000 and size is 1.5ft*1.5ft and one serving is upto 250 gms.the feeder can accomadate food of two days. 
+
+      
