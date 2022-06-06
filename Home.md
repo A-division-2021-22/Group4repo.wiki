@@ -1,3 +1,3 @@
 
-# Welcome to project for engineering exploration by Team04!
-## Team mentor: Krishna pai
+# Welcome to project for Engineering Exploration by Team04!
+## Team Mentor: Krishna Pai
