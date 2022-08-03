@@ -15,7 +15,7 @@ Should Roscoe report ethical violations of his former company.
 3. Mention the solution you chose? Justify by relating it NSPE canons
 
 
-**ANSWERS**
+                                                         ANSWERS
 
 ## Member 1
 ### Roll.no 104
