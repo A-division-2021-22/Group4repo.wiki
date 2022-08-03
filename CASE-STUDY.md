@@ -14,3 +14,22 @@ Should Roscoe report ethical violations of his former company.
 2. What are possible solutions?
 3. Mention the solution you chose? Justify by relating it NSPE canons
 
+
+
+## Member 1
+### Roll.no 104
+
+
+
+1. Whether Roscoe to report the ethical voilations of his former company or else just to neglect the issue thinking that now he is not a part of that company.
+
+
+2. Sol'n 1:- To report ethical voilations of his former company.
+   Sol'n 2:- Not to react in any way and to move on
+   Sol'n 3:- To make buyer company to aware about the safety measures of the product confidentially.
+
+3. I would like to choose sol'n 3
+
+The roles of canon 1,5 & 6 come into play as it is the issue of safety and to be fair with others  and to uphold the dignity of  profession.
+   
+
