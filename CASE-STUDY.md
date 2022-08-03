@@ -30,8 +30,8 @@ Should Roscoe report ethical violations of his former company.
 
    Sol'n 3:- To make buyer company to aware about the safety measures of the product confidentially.
 
-3. I would like to choose sol'n 3
 
+3. I would like to choose sol'n 3
 The roles of canon 1,5 & 6 come into play as it is the issue of safety and to be fair with others  and to uphold the dignity of  profession.
    
 
