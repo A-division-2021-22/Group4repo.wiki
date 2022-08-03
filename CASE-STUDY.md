@@ -25,6 +25,7 @@ Should Roscoe report ethical violations of his former company.
 
 
 2. Sol'n 1:- To report ethical voilations of his former company.
+
    Sol'n 2:- Not to react in any way and to move on
    Sol'n 3:- To make buyer company to aware about the safety measures of the product confidentially.
 
