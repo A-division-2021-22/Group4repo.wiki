@@ -83,9 +83,9 @@ Canon6:engineers shall act in such a manner as to uphold and enhance the honor, 
 1.The ethical dileema identified was whether Roswe must report the ethical violationto his former company was going to perform. As the project data suggeststhat the company was in financial trouble ,they were going to skip the test and pass it off, however if Roswe reported the company would loose the deal and also ruin its image<br/>
 
 
-2.Roswe warns his former boss about the possible disaster hapenning if the test was not performed
-Roswe joins the company back and looks through the financial trouble faced by the company 
-Roswe informs the company members about the false test that was going to happen<br/>
+2.solution 1:Roscoe warns his former boss about the possible disasters hapenning if the test was not performed
+solution 2:Roswe joins the company back and looks through the financial trouble faced by the company 
+solution 3:Roswe informs the company members about the false test that was going to happen<br/>
 
 
 3.I choose solution1 as this solution is for the welfare of the company and the safety of the system as suggested by the fundamental canon 4 and 5.
