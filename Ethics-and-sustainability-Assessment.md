@@ -39,8 +39,8 @@ Should Roscoe report ethical violations of his former company.
 
                                                          ANSWERS
 
-## Member 1
-#Adarsh Uppin
+### Member 1
+### Adarsh Uppin
 
 
 
@@ -58,17 +58,20 @@ Should Roscoe report ethical violations of his former company.
 
 The roles of canon 1,5 & 6 come into play as it is the issue of safety and to be fair with others  and to uphold the dignity of  profession.<br/>
 
-## Member 02<br/>
-# Lubna shaikh
+### Member 02<br/>
+### Lubna shaikh
 
-What is the ethical dilemma in the case study?<br/>
+1. What is the ethical dilemma in the case study?<br/>
 The ethical dilemma was after he quits,whether he should report the violation to skip the extra testing and falsify the paperwork.
 
 
-What aare the possible solutions?<br/>
+What are the possible solutions?<br/>
 Solution 1: to report to ethical violation and choose his professionalism and ensure safety and dignity of profession.
+
 Solution2:just to telll everyone who canable to takehis osition after he quits,tell them the consequences,make ateam so that the CEO refuses.
+
 Solution3:try to work hard and continue the job or bring the investors to solve the problems of the company, as there will be nofinancial problem then no violation.<br/>
+
 Solution4: he should onvince the CE0 that it will be wrong.
 
 Mention which solution did you choose? Justify by relating it to NSPE canons/code of ethics.
@@ -77,25 +80,28 @@ Canon1:engineers shall hold paramount the safety,health and welfare of public
 Canon4:engineers shall act in professional matter for each employee or client as faithful agents or trustes and shall avoid conflicts.
 Canon6:engineers shall act in such a manner as to uphold and enhance the honor, integrity,and dignity of profession.
 
-## Member 03<br/>
-# Lekhashree Mallapur
+### Member 03<br/>
+### Lekhashree Mallapur
 
-1.The ethical dileema identified was whether Roswe must report the ethical violationto his former company was going to perform. As the project data suggeststhat the company was in financial trouble ,they were going to skip the test and pass it off, however if Roswe reported the company would loose the deal and also ruin its image<br/>
-
-
-2.solution 1:Roscoe warns his former boss about the possible disasters hapenning if the test was not performed
-solution 2:Roswe joins the company back and looks through the financial trouble faced by the company 
-solution 3:Roswe informs the company members about the false test that was going to happen<br/>
+1. The ethical dileema identified was whether Roswe must report the ethical violationto his former company was going to perform. As the project data suggeststhat the company was in financial trouble ,they were going to skip the test and pass it off, however if Roswe reported the company would loose the deal and also ruin its image<br/>
 
 
-3.I choose solution1 as this solution is for the welfare of the company and the safety of the system as suggested by the fundamental canon 4 and 5.
+2. Solution 1:Roscoe warns his former boss about the possible disasters hapenning if the test was not performed
 
-## Member 04<br/>
-# POOJA G ARAGODDI
+   Solution 2:Roswe joins the company back and looks through the financial trouble faced by the company 
+
+   Solution 3:Roscoe informs the company members about the false test that was going to happen<br/>
+
+
+3. I choose Solution 1 ,as this solution is for the welfare of the company and the safety of the system as suggested by the fundamental canon 4 and 5.
+
+### Member 04<br/>
+### POOJA G ARAGODDI
 
 1.The ethical dilemma identified as that to sign of the papers of testing or to be was in the dilemma that to listen to the order of manager or not showing concern towards society  by a following non ethical issues or to show concern towards the people.
 
 2.Solution1 : He should be aware and try to explain about the ethical issues and trust towards the people.
+
 Solution 2: Indeed, he refuses the society safety,he could resign the job rather than making the people fall in trouble 
 
 3.Choosen the solution 1 and 2 as the solutions for the welfare of public as suggested by the fundamental cannons.
