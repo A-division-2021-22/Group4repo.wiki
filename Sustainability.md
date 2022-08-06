@@ -30,19 +30,19 @@ Therefore, Emission factor=0.82kg of Co2
 Yearly carbon foot print= 730*0.82
                                           =598.6kg of Co2<br/>
 
-For charging laptop and mobile, 100w and mobile charge 30w both used for 12 hrs
-Total usage= 30*1+1000*1
-                    = 0.13kwh
-Yearly charge= 0.13*365
-                        = 47.45kwh
-Cost                = 4.5
-Yearly cost= 47.45*4.5
+For charging laptop and mobile, 100w and mobile charge 30w both used for 12 hrs<br/>
+Total usage= 30*1+1000*1<br/>
+                    = 0.13kwh<br/>
+Yearly charge= 0.13*365<br/>
+                        = 47.45kwh<br/>
+Cost                = 4.5<br/>
+Yearly cost= 47.45*4.5<br/>
                    = 213.52kg
 Emission factor= 0.82kg of Co2
                            = 0.82*47.45
-                           = 38.909kg of Co2
-Total yearly cost= 3162.72
-Total carbon footprint=1236.109
+                           = 38.909kg of Co2<br/>
+Total yearly cost= 3162.72<br/>
+Total carbon footprint=1236.109<br/>
 
 
 
