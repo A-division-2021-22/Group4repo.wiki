@@ -2,7 +2,8 @@
 
 
 ### SUSTAINABILITY ASSESSMENT
-![](https://github.com/A-division-2021-22/Group4repo/blob/main/sustainability%20lekha.jpg)
+
+
 ## Member 01
 #Adarsh Uppin
  1. LED Bulb
