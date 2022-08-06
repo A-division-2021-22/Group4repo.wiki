@@ -1,2 +1,2 @@
-## Front model
-<img scr="https://github.com/A-division-2021-22/Group4repo/blob/main/front%20look%20(2).png" width="400" height="400">
+## Inside model<br/>
+<img scr="https://github.com/A-division-2021-22/Group4repo/blob/main/inside%20model.jpeg"width="400"height="400'>
