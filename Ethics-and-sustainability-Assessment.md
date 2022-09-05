@@ -61,6 +61,7 @@ Total carbon footprint=1236.109<br/>
 
 
 
+
 ### ETHICS ASSESSMENT
 # A sinking situation
 
