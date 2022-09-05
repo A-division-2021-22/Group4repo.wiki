@@ -58,6 +58,11 @@ Emission factor= 0.82kg of Co2
                            = 38.909kg of Co2<br/>
 Total yearly cost= 3162.72<br/>
 Total carbon footprint=1236.109<br/>
+<br><img src="https://github.com/A-division-2021-22/Group4repo/blob/main/basic%20model%20feeder.jpeg?raw=true" width="550" height="500" />
+<br><img src="https://github.com/A-division-2021-22/Group4repo/blob/main/basic%20model%20feeder.jpeg?raw=true" width="550" height="500" />
+
+<br><img src="https://github.com/A-division-2021-22/Group4repo/blob/main/basic%20model%20feeder.jpeg?raw=true" width="550" height="500" />
+
 
 
 
